@@ -1,6 +1,6 @@
-# Real-Time LFM Pulse Compression Core for Radar Digital Receivers
+# Real-Time LFM Pulse Compression 
 
-A fixed-point **Linear Frequency Modulated (LFM) Pulse Compression System** designed for radar Digital Receivers (DRX), modeled in **MATLAB** and implemented in synthesizable **VHDL** targeting a **Xilinx Kintex-7 FPGA**. 
+A fixed-point **Linear Frequency Modulated (LFM) Pulse Compression System**, modeled in **MATLAB** and implemented in synthesizable **VHDL** targeting a **Xilinx Kintex-7 FPGA**. 
 
 The system processes an incoming **10 µs LFM radar pulse** spanning a **25–35 MHz frequency range**, performs digital downconversion (DDC) and I/Q baseband extraction, and applies matched filtering to compress the echo into an approximately **0.1 µs output pulse**, targeting a **Pulse Compression Ratio (PCR) of 100 (20 dB)**.
 
